@@ -1,0 +1,979 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mesa Calma — Trabalhos de Casa em 25 Minutos Sem Gritos (6–12 Anos)</title>
+  <meta name="description" content="O método prático em Português de Portugal para transformar os trabalhos de casa num bloco calmo de 25 minutos — com 20 scripts prontos, plano de 28 dias e adaptação dos 6 aos 12 anos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script src="./config.js?v=1"></script>
+  <script>
+    (function () {
+      var cfg = window.SITE_CONFIG || {};
+      var PIXEL_ID = cfg.pixelId || "1504985188509464";
+      if (PIXEL_ID && PIXEL_ID.indexOf("{{") === -1) {
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+        n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+        document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', PIXEL_ID);
+        fbq('track', 'PageView');
+        fbq('track', 'ViewContent', {
+          value: cfg.priceEur || 12.9,
+          currency: 'EUR',
+          content_name: cfg.siteName || 'Mesa Calma — Trabalhos de Casa Sem Gritos',
+          content_type: 'product'
+        });
+      }
+      window.trackCheckoutClick = function () {
+        if (typeof window.fbq === 'function') {
+          window.fbq('track', 'InitiateCheckout', {
+            value: cfg.priceEur || 12.9,
+            currency: 'EUR',
+            content_name: cfg.siteName || 'Mesa Calma — Trabalhos de Casa Sem Gritos',
+            content_type: 'product'
+          });
+        }
+      };
+    })();
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAF7F2;
+      --surface: #FFFFFF;
+      --cream: #F3EDE3;
+      --ink: #1D241F;
+      --muted: #525953;
+      --sage: #2E523C;
+      --sage-dark: #1F3B2A;
+      --sage-soft: #E9F2EC;
+      --terra: #B45A38;
+      --terra-dark: #934528;
+      --terra-soft: #FBF0EA;
+      --border: #E2D9CB;
+      --radius: 16px;
+      --shadow: 0 12px 32px rgba(29, 36, 31, 0.08);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    h1, h2, h3, .serif {
+      font-family: 'Fraunces', Georgia, serif;
+      color: var(--ink);
+      line-height: 1.18;
+      letter-spacing: -0.015em;
+    }
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* TOP BAR */
+    .topbar {
+      background: var(--sage-dark);
+      color: #FAF7F2;
+      text-align: center;
+      padding: 9px 16px;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+    .topbar span { color: #F0C997; }
+
+    /* HERO */
+    .hero {
+      padding: 36px 0 48px;
+      background: linear-gradient(180deg, #FAF7F2 0%, #F3ECE0 100%);
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .kicker {
+      display: inline-block;
+      background: var(--terra-soft);
+      color: var(--terra-dark);
+      border: 1px solid #ECCBB9;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 6px 13px;
+      border-radius: 99px;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(29px, 3.8vw, 44px);
+      margin-bottom: 14px;
+    }
+    .hero-sub {
+      font-size: 17px;
+      color: var(--muted);
+      margin-bottom: 18px;
+      max-width: 560px;
+    }
+    .trust-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      margin-bottom: 20px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--sage-dark);
+    }
+    .trust-pills span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .price-box-hero {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 6px 18px rgba(29,36,31,0.05);
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 4px;
+    }
+    .price-now {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      line-height: 1;
+    }
+    .price-meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .price-anchor {
+      font-size: 13px;
+      color: var(--terra-dark);
+      font-weight: 600;
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      max-width: 440px;
+      background: var(--terra);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 17px;
+      padding: 16px 24px;
+      border-radius: 12px;
+      box-shadow: 0 10px 24px rgba(180, 90, 56, 0.28);
+      transition: transform 0.15s ease, background 0.15s ease;
+      text-align: center;
+    }
+    .cta-btn:hover { background: var(--terra-dark); transform: translateY(-1px); }
+    .pay-strip {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+    .hero-visual {
+      position: relative;
+    }
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .hero-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+    .hero-card-cap {
+      padding: 14px 18px;
+      background: var(--sage-dark);
+      color: #FAF7F2;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .hero-card-cap strong { color: #F0C997; }
+
+    /* SECTIONS */
+    .sec { padding: 58px 0; }
+    .sec.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .sec-head { max-width: 720px; margin: 0 auto 34px; text-align: center; }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--terra);
+      margin-bottom: 8px;
+    }
+    .sec-head h2 { font-size: clamp(24px, 3.2vw, 34px); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); font-size: 16.5px; }
+
+    /* PAIN VS METHOD */
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+    }
+    .vs-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+    .vs-card.win {
+      border: 2px solid var(--sage);
+      background: #F7FBF8;
+    }
+    .vs-card h3 { font-size: 21px; margin-bottom: 14px; }
+    .vs-list { list-style: none; display: grid; gap: 11px; font-size: 15.5px; }
+    .vs-list li { padding-left: 26px; position: relative; color: #2F3631; }
+    .vs-list.bad li::before { content: "✗"; position: absolute; left: 0; color: #B54032; font-weight: 800; }
+    .vs-list.good li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 800; }
+
+    /* 4 STEPS */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .step-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--sage);
+      border-radius: 14px;
+      padding: 20px 18px;
+    }
+    .step-badge {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--terra-dark);
+      margin-bottom: 8px;
+    }
+    .step-card h3 { font-size: 19px; margin-bottom: 8px; }
+    .step-card p { font-size: 14.5px; color: var(--muted); }
+
+    /* REAL SAMPLE SCRIPT BOX */
+    .sample-box {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--bg);
+      border: 2px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .sample-head {
+      background: var(--sage-dark);
+      color: #FAF7F2;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .sample-head h3 { color: #FAF7F2; font-size: 21px; }
+    .sample-tag {
+      background: #F0C997;
+      color: #1D241F;
+      font-size: 12.5px;
+      font-weight: 800;
+      padding: 5px 11px;
+      border-radius: 8px;
+    }
+    .sample-body { padding: 24px; display: grid; gap: 14px; }
+    .s-row {
+      padding: 14px 16px;
+      border-radius: 10px;
+      font-size: 15.5px;
+    }
+    .s-bad { background: #FDF2EE; border-left: 4px solid #B54032; }
+    .s-good { background: #EEF7F1; border-left: 4px solid #2E6B46; font-size: 16.5px; }
+    .s-planb { background: #FAF5E8; border-left: 4px solid #B07C25; }
+    .s-row strong { display: block; margin-bottom: 4px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.05em; }
+
+    /* GALLERY */
+    .gallery-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+    .g-tab {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 10px 16px;
+      border-radius: 99px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .g-tab.active, .g-tab:hover {
+      background: var(--sage);
+      border-color: var(--sage);
+      color: #FFFFFF;
+    }
+    .gallery-frame {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .gallery-frame img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid #EAE2D6;
+    }
+    .gallery-cap {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 14.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    /* MODULES */
+    .mod-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .mod-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 22px;
+    }
+    .mod-card.bonus {
+      grid-column: 1 / -1;
+      background: var(--terra-soft);
+      border-color: #EBC9B7;
+    }
+    .mod-label {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--sage);
+      background: var(--sage-soft);
+      padding: 4px 10px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+    .mod-card.bonus .mod-label { background: var(--terra); color: #FFF; }
+    .mod-card h3 { font-size: 20px; margin-bottom: 8px; }
+    .mod-card p { font-size: 15px; color: var(--muted); margin-bottom: 10px; }
+    .mod-meta { font-size: 13px; font-weight: 700; color: var(--sage-dark); }
+
+    /* FOR WHOM */
+    .who-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+
+    /* OFFER BOX */
+    .offer-box {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 2px solid var(--sage);
+      border-radius: 20px;
+      padding: 34px 30px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+    .offer-list {
+      list-style: none;
+      text-align: left;
+      max-width: 540px;
+      margin: 20px auto 24px;
+      display: grid;
+      gap: 10px;
+      font-size: 15.5px;
+    }
+    .offer-list li { padding-left: 26px; position: relative; }
+    .offer-list li::before { content: "✓"; position: absolute; left: 0; color: var(--sage); font-weight: 800; }
+    .offer-price-big {
+      font-family: 'Fraunces', Georgia, serif;
+      font-size: 46px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      line-height: 1.05;
+      margin: 8px 0 6px;
+    }
+    .offer-note { font-size: 14px; color: var(--muted); margin-bottom: 18px; }
+    .guarantee-box {
+      margin-top: 24px;
+      background: var(--sage-soft);
+      border: 1px solid #C5DEC9;
+      border-radius: 14px;
+      padding: 18px 20px;
+      text-align: left;
+      font-size: 14.5px;
+      color: #1F3B2A;
+    }
+    .guarantee-box strong { display: block; font-size: 16px; margin-bottom: 4px; }
+
+    /* FAQ */
+    .faq-list { max-width: 760px; margin: 0 auto; display: grid; gap: 12px; }
+    details.faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+    details.faq-item summary {
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    details.faq-item summary::after { content: "+"; font-size: 20px; color: var(--sage); font-weight: 700; }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { margin-top: 10px; font-size: 15px; color: var(--muted); }
+
+    .faq-cta { text-align: center; margin-top: 32px; }
+    .cta-meta { font-size: 13.5px; color: var(--muted); margin-top: 8px; }
+    .legal-note {
+      max-width: 760px;
+      margin: 28px auto 0;
+      font-size: 12.5px;
+      color: #6B655D;
+      line-height: 1.55;
+      text-align: center;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1B241E;
+      color: #D7D2C9;
+      padding: 32px 0 88px;
+      text-align: center;
+      font-size: 13.5px;
+    }
+    footer a { color: #F0C997; }
+    .footer-legal { margin-top: 8px; font-size: 12px; color: #9EA6A0; }
+
+    /* MOBILE STICKY BAR */
+    .mobile-sticky {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(255, 255, 255, 0.97);
+      border-top: 1px solid var(--border);
+      box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.1);
+      padding: 10px 14px;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      z-index: 999;
+      transform: translateY(100%);
+      transition: transform 0.2s ease;
+    }
+    .mobile-sticky.is-visible { transform: translateY(0); }
+    .m-price span { display: block; font-size: 11.5px; color: var(--muted); font-weight: 600; }
+    .m-price strong { font-family: 'Fraunces', Georgia, serif; font-size: 22px; color: var(--sage-dark); line-height: 1.1; }
+    .mobile-sticky .cta-btn {
+      width: auto;
+      padding: 12px 18px;
+      font-size: 14.5px;
+      border-radius: 10px;
+      box-shadow: none;
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .vs-grid, .who-grid, .mod-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .hero { padding: 24px 0 36px; }
+      .hero-visual { order: 1; }
+      .hero-card img { aspect-ratio: 16 / 10; }
+      .hero-grid { gap: 22px; }
+      .hero { padding: 18px 0 30px; }
+      .hero h1 { font-size: 26px; margin-bottom: 10px; }
+      .hero-sub { font-size: 15px; margin-bottom: 12px; }
+      .trust-pills { gap: 6px 12px; margin-bottom: 14px; font-size: 13px; }
+      .price-box-hero { padding: 12px 14px; margin-bottom: 12px; }
+      .sec { padding: 44px 0; }
+      .offer-box { padding: 26px 18px; }
+      .mobile-sticky { display: flex; }
+    }
+    @media (max-width: 520px) {
+      .steps-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 27px; }
+      .hero-sub { font-size: 15.5px; }
+      .cta-btn { font-size: 14.5px; padding: 15px 12px; white-space: nowrap; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    2.º Período Escolar em Portugal · <span>5 Guias Práticos em PDF (6–12 Anos) · Acesso Imediato</span>
+  </div>
+
+  <main>
+    <!-- DOBRA 1: HERO (CONTINUIDADE EXATA COM CR01) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Trabalhos de Casa · 6–12 Anos (PT)</span>
+          <h1>Trabalhos de casa em 25 minutos — sem gritos, sem negociações e sem culpa ao jantar.</h1>
+          <p class="hero-sub">
+            O método prático em <strong>5 guias digitais em PDF</strong> (com o Protocolo dos 25 Minutos, 20 Scripts Prontos e Plano de 28 Dias) para devolver a calma às 18h em casa — mesmo nos dias mais cansativos.
+          </p>
+
+          <div class="trust-pills">
+            <span>✓ 30 páginas práticas + folhas imprimíveis A4</span>
+            <span>✓ 100% Português de Portugal</span>
+            <span>✓ Garantia total de 15 dias</span>
+          </div>
+
+          <div class="price-box-hero">
+            <div class="price-row">
+              <span class="price-now">12,90 €</span>
+              <span class="price-meta">Pagamento único · IVA 6% incluído · Sem subscrição</span>
+            </div>
+            <div class="price-anchor">Menos do que 1 hora de explicações particulares em Portugal — para usar todo o ano letivo.</div>
+          </div>
+
+          <a id="hero-cta" class="cta-btn js-checkout" href="https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10">
+            Quero o Método Mesa Calma — 12,90 € →
+          </a>
+          <p class="pay-strip">MB WAY · Multibanco · Cartão · PayPal · Acesso imediato após confirmação</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="./assets/photo-calm.jpg" width="640" height="480" alt="Mãe e criança tranquilas à mesa durante o bloco de 25 minutos dos trabalhos de casa" />
+            <div class="hero-card-cap">
+              <span><strong>Protocolo 25 Min</strong> · 6–12 anos</span>
+              <span style="white-space:nowrap;">5 PDFs · PT-PT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DOR VS MÉTODO -->
+    <section class="sec alt">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">O Problema Real das 18h</div>
+          <h2>Quando 20 minutos de fichas viram 2 horas de desgaste</h2>
+          <p>O problema raramente é a matéria da escola. É tentar começar os trabalhos de casa sem um ritual previsível depois de um dia inteiro de aulas e trabalho.</p>
+        </div>
+
+        <div class="vs-grid">
+          <div class="vs-card">
+            <h3>No improviso das 18h</h3>
+            <ul class="vs-list bad">
+              <li>«Só mais 5 minutos no telemóvel» que viram meia hora de discussão.</li>
+              <li>Repetir seis vezes para abrir a mochila até o tom de voz subir.</li>
+              <li>Ficar sentado ao lado a corrigir cada palavra enquanto o jantar espera.</li>
+              <li>Choro, bloqueio no «não sei fazer» e culpa na hora de ir para a cama.</li>
+            </ul>
+          </div>
+
+          <div class="vs-card win">
+            <h3>Com o Método Mesa Calma</h3>
+            <ul class="vs-list good">
+              <li><strong>Transição previsível:</strong> 15 minutos de lanche e descanso sem ecrãs antes de abrir o caderno.</li>
+              <li><strong>Bloco visível de 25 minutos:</strong> início claro, fim claro e tempo livre garantido no alarme.</li>
+              <li><strong>20 scripts prontos:</strong> sabe exatamente o que dizer quando surge resistência ou bloqueio.</li>
+              <li><strong>Autonomia progressiva:</strong> o Método do Semáforo acaba com o «mãe, vem cá!» de 2 em 2 minutos.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OS 4 PASSOS DO PROTOCOLO -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Como Funciona na Prática</div>
+          <h2>Uma sequência simples de 4 passos que substitui o improviso</h2>
+          <p>Desenhada para caber numa semana real de trabalho em Portugal — sem teorias longas nem sistemas complicados.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-badge">Passo 1 · 15 min</span>
+            <h3>Descompressão</h3>
+            <p>Lanche simples, água, casa de banho e pausa curta sem ecrãs para baixar o cansaço pós-escola.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Passo 2 · 3 min</span>
+            <h3>Mesa Limpa</h3>
+            <p>Apenas 1 caderno ou ficha de cada vez, estojo essencial e telemóveis estacionados fora da mesa.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Passo 3 · 25 min</span>
+            <h3>Bloco com Relógio</h3>
+            <p>Temporizador visível, dúvidas marcadas com «?» e adulto por perto sem vigiar cada vírgula.</p>
+          </div>
+          <div class="step-card">
+            <span class="step-badge">Passo 4 · Fecho</span>
+            <h3>Tempo Livre</h3>
+            <p>Revisão rápida de 2 minutos, mochila pronta para o dia seguinte e tempo livre merecido sem culpa.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AMOSTRA REAL DO MÓDULO 2 (PROVA HONESTA DE QUALIDADE) -->
+    <section class="sec alt">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Amostra Real do Módulo 2 · Script #04</div>
+          <h2>Veja exatamente o nível de clareza dos guias antes de comprar</h2>
+          <p>Não são conselhos genéricos que encontra em qualquer artigo. Cada um dos 20 scripts traz o que evitar, a frase exata palavra por palavra e o Plano B se a criança insistir.</p>
+        </div>
+
+        <article class="sample-box">
+          <div class="sample-head">
+            <h3>Quando o miúdo diz: «Só mais 5 minutos no telemóvel!»</h3>
+            <span class="sample-tag">Retirado do Módulo 2 · PT-PT</span>
+          </div>
+          <div class="sample-body">
+            <div class="s-row s-bad">
+              <strong>✗ O que evitar</strong>
+              Arrancar o telemóvel da mão de repente aos gritos ou ceder «só hoje» (destrói a regra para o resto da semana).
+            </div>
+            <div class="s-row s-good">
+              <strong>✓ Diga exatamente isto (tom calmo e firme)</strong>
+              «O telemóvel fica aqui a descansar na cozinha enquanto o temporizador trabalha. Assim que os 25 minutos terminarem e arrumares a mochila, o telemóvel volta para ti sem eu dizer nada.»
+            </div>
+            <div class="s-row s-planb">
+              <strong>→ Se insistir (Plano B)</strong>
+              Estenda a mão aberta com calma e espere em silêncio 5 segundos: «Pões tu o telemóvel na bancada ou ponho eu?»
+            </div>
+          </div>
+        </article>
+
+        <div style="text-align:center;margin-top:26px;">
+          <a class="cta-btn js-checkout" href="https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10">
+            Quero os 5 Guias Completos — 12,90 € →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA DE PRÉVIAS REAIS DOS PDFs -->
+    <section class="sec" id="por-dentro">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Por Dentro dos Guias</div>
+          <h2>Páginas reais dos PDFs — claras, práticas e fáceis de ler</h2>
+          <p>Nada de teoria longa. Cada página foi diagramada para ler no telemóvel em poucos minutos ou imprimir em A4 e deixar à mão na mesa de estudo.</p>
+        </div>
+
+        <div class="gallery-tabs" role="tablist" aria-label="Prévias dos guias">
+          <button type="button" class="g-tab active" role="tab" aria-selected="true" data-img="./assets/preview-mod1-cover.png" data-alt="Capa do Módulo 1: O Protocolo dos 25 Minutos" data-cap="Módulo 1 · Capa — O Protocolo dos 25 Minutos, com o que vai aplicar logo no primeiro dia.">Módulo 1 · Capa</button>
+          <button type="button" class="g-tab" role="tab" aria-selected="false" data-img="./assets/preview-mod1-protocolo.png" data-alt="Página do Módulo 1 com os 4 erros invisíveis das 18h e os 4 passos do protocolo" data-cap="Módulo 1 · Os 4 erros invisíveis que transformam 20 minutos em 2 horas de desgaste, e os 4 passos do protocolo.">Módulo 1 · Protocolo</button>
+          <button type="button" class="g-tab" role="tab" aria-selected="false" data-img="./assets/preview-mod2-scripts.png" data-alt="Página do Módulo 2 com a Regra dos 3 Rs e os Scripts #01 e #02" data-cap="Módulo 2 · A Regra dos 3 Rs e os primeiros scripts: o que evitar, a frase exata e o Plano B.">Módulo 2 · Scripts</button>
+          <button type="button" class="g-tab" role="tab" aria-selected="false" data-img="./assets/preview-mod3-plano.png" data-alt="Página do Módulo 3 com o Plano de 28 Dias, semanas 1 e 2, dia a dia" data-cap="Módulo 3 · O Plano de 28 Dias, dia a dia: objetivo, ação prática de 10 minutos e sinal de progresso.">Módulo 3 · Plano 28 Dias</button>
+          <button type="button" class="g-tab" role="tab" aria-selected="false" data-img="./assets/preview-mod4-idades.png" data-alt="Página do Módulo 4 com a matriz de autonomia por faixa etária dos 6 aos 12 anos" data-cap="Módulo 4 · Matriz de autonomia por faixa etária: 6–7, 8–9 e 10–12 anos.">Módulo 4 · Por Idade</button>
+          <button type="button" class="g-tab" role="tab" aria-selected="false" data-img="./assets/preview-bonus-testes.png" data-alt="Página do bónus com o Plano dos 5 Dias de revisão para testes" data-cap="Bónus · O Plano dos 5 Dias de revisão para testes, com 15 minutos por dia.">Bónus · Testes</button>
+        </div>
+
+        <figure class="gallery-frame">
+          <img id="gallery-img" src="./assets/preview-mod1-cover.png" width="1075" height="1521" loading="lazy" alt="Capa do Módulo 1: O Protocolo dos 25 Minutos" />
+          <figcaption class="gallery-cap" id="gallery-cap">Módulo 1 · Capa — O Protocolo dos 25 Minutos, com o que vai aplicar logo no primeiro dia.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- MÓDULOS -->
+    <section class="sec alt" id="modulos">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">O Que Recebe na Sua Área de Acesso</div>
+          <h2>4 Módulos + 1 Bónus incluído, em Português de Portugal</h2>
+          <p>5 guias em PDF, 30 páginas A4 no total, escritos para a rotina real de famílias em Portugal no 1.º e 2.º ciclos.</p>
+        </div>
+
+        <div class="mod-grid">
+          <article class="mod-card">
+            <span class="mod-label">Módulo 1 · Acesso Imediato</span>
+            <h3>O Protocolo dos 25 Minutos</h3>
+            <p>Porque as 18h viram discussão e os 4 erros invisíveis que pioram a resistência. O ritual de descompressão de 15 minutos, a Regra da Mesa Limpa, o bloco de 25 minutos passo a passo e o Método do Semáforo para dúvidas — ajudar sem fazer o trabalho pelo miúdo.</p>
+            <div class="mod-meta">7 páginas · 3 casos práticos + Folha de Arranque imprimível</div>
+          </article>
+
+          <article class="mod-card">
+            <span class="mod-label">Módulo 2 · Acesso Imediato</span>
+            <h3>20 Scripts Prontos Sem Gritos</h3>
+            <p>A frase exata, palavra por palavra, para os momentos que mais desgastam: «Não me apetece!», «Só mais 5 minutos no telemóvel!», «Não sei fazer nada disto!», choro, fugas à casa de banho, «prometo que faço depois do jantar». Inclui o script para quando é o adulto que perde a paciência e o fecho que cria hábito.</p>
+            <div class="mod-meta">8 páginas · 20 scripts com «o que evitar», frase exata e Plano B</div>
+          </article>
+
+          <article class="mod-card">
+            <span class="mod-label">Módulo 3 · Acesso Imediato</span>
+            <h3>O Plano de 28 Dias</h3>
+            <p>Um passo por dia, cerca de 10 minutos, durante 4 semanas: instalar a previsibilidade, substituir gritos por scripts, ganhar independência e consolidar a rotina para o resto do ano letivo. Cada dia traz o objetivo, a ação prática e o sinal de progresso.</p>
+            <div class="mod-meta">6 páginas · 4 semanas, dia a dia</div>
+          </article>
+
+          <article class="mod-card">
+            <span class="mod-label">Módulo 4 · Acesso Imediato</span>
+            <h3>Autonomia por Idade &amp; Regra dos Ecrãs</h3>
+            <p>O que é realista esperar de uma criança de 6, 9 ou 11 anos. Matriz de autonomia para 6–7, 8–9 e 10–12 anos, as leis da casa para ecrãs em dias de escola, como gerir mais do que um filho e o Mapa Semanal de disciplinas, entregas e testes do 2.º ciclo.</p>
+            <div class="mod-meta">5 páginas · Matriz por idade + Mapa Semanal imprimível</div>
+          </article>
+
+          <article class="mod-card bonus">
+            <span class="mod-label">Bónus Incluído · Disponível a partir do 7.º dia</span>
+            <h3>Kit de Revisão para Testes Sem Stress</h3>
+            <p>O Plano dos 5 Dias (15 minutos por dia em vez de 2 horas na véspera), 4 técnicas de estudo ativo, orientações por disciplina em Portugal e uma folha imprimível para usar em cada teste. Fica disponível na mesma área de acesso 7 dias após a compra.</p>
+            <div class="mod-meta">4 páginas · Plano dos 5 Dias + folha imprimível</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUEM É -->
+    <section class="sec">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Antes de Decidir</div>
+          <h2>Para quem é o Método Mesa Calma</h2>
+        </div>
+        <div class="who-grid">
+          <div class="vs-card win">
+            <h3>Faz sentido para si se…</h3>
+            <ul class="vs-list good">
+              <li>Tem um filho ou filha entre os 6 e os 12 anos (1.º ou 2.º ciclo) em Portugal.</li>
+              <li>Os trabalhos de casa ao fim da tarde acabam quase sempre em chamadas de atenção repetidas.</li>
+              <li>Quer uma rotina previsível, com frases prontas, em vez de improvisar todos os dias.</li>
+              <li>Prefere aplicar 10 minutos por dia, passo a passo, durante 28 dias.</li>
+            </ul>
+          </div>
+          <div class="vs-card">
+            <h3>Provavelmente não é para si se…</h3>
+            <ul class="vs-list bad">
+              <li>Procura explicações da matéria escolar (Matemática, Português, Inglês).</li>
+              <li>Espera uma solução que funcione sem qualquer participação do adulto.</li>
+              <li>Procura acompanhamento clínico ou terapêutico — estes guias são de organização e comunicação em casa.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="sec alt" id="oferta">
+      <div class="container">
+        <div class="offer-box">
+          <div class="sec-kicker">Método Mesa Calma · Portugal</div>
+          <h2 style="font-size:clamp(26px,3.2vw,36px);">Trabalhos de Casa Sem Gritos em 28 Dias</h2>
+
+          <ul class="offer-list">
+            <li><strong>Módulo 1</strong> — O Protocolo dos 25 Minutos (7 páginas)</li>
+            <li><strong>Módulo 2</strong> — 20 Scripts Prontos Sem Gritos (8 páginas)</li>
+            <li><strong>Módulo 3</strong> — O Plano de 28 Dias (6 páginas)</li>
+            <li><strong>Módulo 4</strong> — Autonomia por Idade &amp; Regra dos Ecrãs (5 páginas)</li>
+            <li><strong>Bónus incluído</strong> — Kit de Revisão para Testes Sem Stress (4 páginas, disponível a partir do 7.º dia)</li>
+            <li>Folhas imprimíveis em A4 incluídas nos guias (Folha de Arranque, Mapa Semanal e folha de revisão para testes)</li>
+            <li>Acesso digital imediato aos Módulos 1 a 4, para ler no telemóvel, tablet ou computador</li>
+          </ul>
+
+          <div class="offer-price-big">12,90 €</div>
+          <p class="offer-note">Pagamento único · IVA 6% incluído · Sem subscrição<br />Menos do que 1 hora de explicações particulares em Portugal — para usar todo o ano letivo.</p>
+
+          <a class="cta-btn js-checkout" href="https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10">
+            Quero o Método Mesa Calma — 12,90 € →
+          </a>
+          <p class="pay-strip">MB WAY · Multibanco · Cartão · PayPal · Pagamento seguro processado pela Hotmart</p>
+
+          <div class="guarantee-box">
+            <strong>Garantia incondicional de 15 dias</strong>
+            Leia e aplique os guias durante 15 dias. Se achar que o Método Mesa Calma não ajudou a tornar os trabalhos de casa mais calmos, peça o reembolso diretamente na Hotmart ou escreva para <a href="mailto:contacto@claroeditorial.com">contacto@claroeditorial.com</a> e devolvemos 100% do valor pago (12,90 €), sem perguntas.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec" id="faq">
+      <div class="container">
+        <div class="sec-head">
+          <div class="sec-kicker">Perguntas Frequentes</div>
+          <h2>Dúvidas comuns antes de começar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Como recebo os guias depois do pagamento?</summary>
+            <p>É um produto 100% digital em PDF. Assim que o pagamento é confirmado pela Hotmart (no momento, com MB WAY, cartão ou PayPal, ou quando a referência Multibanco é paga), recebe por e-mail o acesso à área de membros com os Módulos 1 a 4. O bónus «Kit de Revisão para Testes Sem Stress» fica disponível na mesma área a partir do 7.º dia.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Serve para o meu filho de 6 anos e também para o de 11?</summary>
+            <p>Sim. O Módulo 4 tem uma matriz de autonomia para 6–7, 8–9 e 10–12 anos, com o papel do adulto e o nível de autonomia esperado em cada faixa. Para os mais novos, o bloco pode ser dividido (por exemplo, 15 + 10 minutos).</p>
+          </details>
+          <details class="faq-item">
+            <summary>E se o meu filho precisar do computador ou do tablet para um trabalho?</summary>
+            <p>O Módulo 4 responde a esta dúvida e explica como enquadrar o uso do computador nos trabalhos escolares sem que ele se transforme em distração durante o bloco.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Preciso de imprimir alguma coisa?</summary>
+            <p>Não é obrigatório. Pode ler tudo no telemóvel ou no tablet. Se preferir, os guias incluem folhas em A4 para imprimir, como a Folha de Arranque e o Mapa Semanal.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quanto tempo tenho de dedicar por dia?</summary>
+            <p>O Plano de 28 Dias foi pensado para cerca de 10 minutos por dia de aplicação por parte do adulto, além do próprio bloco de trabalhos de casa.</p>
+          </details>
+          <details class="faq-item">
+            <summary>O preço de 12,90 € já inclui IVA? Há mensalidades?</summary>
+            <p>Sim, 12,90 € é o valor final em Portugal, com IVA de 6% incluído. É um pagamento único, sem subscrição nem custos adicionais.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Como funciona a garantia de 15 dias?</summary>
+            <p>Tem 15 dias a contar da compra para pedir o reembolso, diretamente na Hotmart ou por e-mail para contacto@claroeditorial.com. O valor de 12,90 € é devolvido na totalidade.</p>
+          </details>
+        </div>
+
+        <div class="faq-cta">
+          <a class="cta-btn js-checkout" href="https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10">
+            Quero os 5 Guias Completos — 12,90 € →
+          </a>
+          <p class="cta-meta">Acesso imediato em PDF · MB WAY, Multibanco e Cartão · 15 dias de garantia</p>
+        </div>
+
+        <p class="legal-note">
+          <strong>Aviso legal:</strong> produto 100% digital (guias em PDF) de organização e comunicação familiar sobre trabalhos de casa. Não substitui acompanhamento escolar especializado, clínico ou terapêutico. Este site não é afiliado nem patrocinado pela Meta Platforms, Inc. (Facebook/Instagram). Suporte: <a href="mailto:contacto@claroeditorial.com">contacto@claroeditorial.com</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>Mesa Calma · Claro Editorial</strong> — mesacalma.claroeditorial.com</p>
+      <p>Suporte: <a href="mailto:contacto@claroeditorial.com">contacto@claroeditorial.com</a></p>
+      <p class="footer-legal">© 2027 Claro Editorial · Pagamento processado pela Hotmart · Garantia incondicional de 15 dias</p>
+      <details class="footer-legal" style="max-width:720px;margin:14px auto 0;text-align:left;">
+        <summary style="cursor:pointer;text-align:center;">Política de Privacidade (RGPD) e Termos de Utilização</summary>
+        <p style="margin-top:10px;"><strong>Privacidade.</strong> Este site usa o Meta Pixel para medir páginas vistas, visualizações de conteúdo e inícios de checkout; pode gerir ou bloquear cookies nas definições do seu navegador. Os dados de compra e faturação são tratados diretamente pela Hotmart, segundo a respetiva política de privacidade. Não recolhemos dados de pagamento neste site. Pode pedir acesso, retificação ou apagamento dos seus dados através de contacto@claroeditorial.com e tem o direito de apresentar reclamação à Comissão Nacional de Proteção de Dados (CNPD).</p>
+        <p style="margin-top:8px;"><strong>Termos.</strong> Produto digital em PDF, sem envio físico. Os Módulos 1 a 4 ficam disponíveis após a confirmação do pagamento; o bónus é libertado ao 7.º dia. Garantia incondicional de 15 dias com reembolso integral de 12,90 €. A licença dos ficheiros é pessoal e intransmissível, sendo proibida a revenda ou redistribuição.</p>
+      </details>
+    </div>
+  </footer>
+
+  <div class="mobile-sticky" aria-hidden="true">
+    <div class="m-price"><span>IVA incluído</span><strong>12,90 €</strong></div>
+    <a class="cta-btn js-checkout" href="https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10" tabindex="-1">Quero o Método →</a>
+  </div>
+
+  <script>
+    (function () {
+      var cfg = window.SITE_CONFIG || {};
+
+      /* Repassa UTMs + fbclid para todos os CTAs .js-checkout preservando ?checkoutMode=10 com um único '?' */
+      var incoming = new URLSearchParams(window.location.search);
+      document.querySelectorAll("a.js-checkout").forEach(function (link) {
+        var baseHref = cfg.checkoutUrl || link.getAttribute("href");
+        try {
+          var url = new URL(baseHref, window.location.href);
+          incoming.forEach(function (value, key) {
+            if (key === "checkoutMode" && url.searchParams.has("checkoutMode")) return;
+            url.searchParams.set(key, value);
+          });
+          link.href = url.toString();
+        } catch (e) { /* mantém o href original */ }
+
+        /* InitiateCheckout antes de navegar para o checkout */
+        link.addEventListener("click", function () {
+          if (typeof window.trackCheckoutClick === "function") window.trackCheckoutClick();
+        });
+      });
+
+      /* Galeria de prévias */
+      var gImg = document.getElementById("gallery-img");
+      var gCap = document.getElementById("gallery-cap");
+      document.querySelectorAll(".gallery-tabs .g-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          document.querySelectorAll(".gallery-tabs .g-tab").forEach(function (t) {
+            t.classList.remove("active");
+            t.setAttribute("aria-selected", "false");
+          });
+          tab.classList.add("active");
+          tab.setAttribute("aria-selected", "true");
+          if (gImg) {
+            gImg.src = tab.getAttribute("data-img");
+            gImg.alt = tab.getAttribute("data-alt") || "";
+          }
+          if (gCap) gCap.textContent = tab.getAttribute("data-cap") || "";
+        });
+      });
+
+      /* Barra fixa no telemóvel: aparece depois do CTA do hero */
+      var bar = document.querySelector(".mobile-sticky");
+      var heroCta = document.getElementById("hero-cta");
+      if (bar && heroCta) {
+        var barLink = bar.querySelector("a");
+        var upd = function () {
+          var past = heroCta.getBoundingClientRect().bottom < 0;
+          bar.classList.toggle("is-visible", past);
+          bar.setAttribute("aria-hidden", past ? "false" : "true");
+          if (barLink) {
+            if (past) barLink.removeAttribute("tabindex");
+            else barLink.setAttribute("tabindex", "-1");
+          }
+        };
+        window.addEventListener("scroll", upd, { passive: true });
+        window.addEventListener("resize", upd);
+        upd();
+      }
+    })();
+  </script>
+</body>
+</html>
