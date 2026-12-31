@@ -2,7 +2,7 @@
 window.SITE_CONFIG = {
   siteDomain: "mesacalma.claroeditorial.com",
   siteName: "Mesa Calma — Trabalhos de Casa Sem Gritos",
-  checkoutUrl: "https://pay.hotmart.com/HOTMART_CODE_MAIN?checkoutMode=10",
+  checkoutUrl: "https://pay.hotmart.com/Q109327496N?checkoutMode=10",
   pixelId: "1504985188509464",
   priceEur: 12.9,
   supportEmail: "contacto@claroeditorial.com"
